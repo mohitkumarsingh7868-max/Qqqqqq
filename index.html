@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shellcase – Premium iPhone Back Covers under ₹199</title>
+<meta name="description" content="Premium and girls iPhone back covers with MagSafe. Every cover under ₹199. Free delivery on 2 or more covers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="announce">Every cover under ₹199! Buy 2 or more covers &amp; get FREE Delivery 🚚</div>
+
+<header class="header">
+  <div class="wrap header-in">
+    <a href="#" class="logo" id="logo">shell<b>case</b></a>
+    <nav class="nav" id="nav" aria-label="Collections and phone models"></nav>
+    <div class="actions">
+      <button class="btn-ghost" id="trackBtn">Track Order</button>
+      <button class="btn-cart" id="cartBtn" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="pill">Premium covers · MagSafe compatible</p>
+        <h1>Every cover<br>under <span class="gold">₹199</span></h1>
+        <p class="lead">Regular covers at ₹129 and premium covers at ₹199. Soft inner lining, shock-absorbent edges and a scratch-proof finish.</p>
+        <div class="hero-cta">
+          <a class="btn blue" href="#collection/premium">Shop Premium</a>
+          <a class="btn line" href="#collection/girls">Girls Covers</a>
+        </div>
+        <p class="note">Buy 2 or more covers: FREE delivery · Prices + 18% GST</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="phone"><i class="lens l1"></i><i class="lens l2"></i><i class="lens l3"></i><span class="ring"></span></div>
+        <div class="price-tag"><small>covers from</small><strong>₹129</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap shop" id="shop">
+    <div class="shop-head">
+      <h2 id="shopTitle">All covers</h2>
+      <div class="tabs" id="tabs" role="tablist" aria-label="Filter covers"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="wrap detail" id="detail" hidden></section>
+
+  <section class="wrap perks">
+    <div><b>Free delivery</b><span>On 2 or more covers</span></div>
+    <div><b>MagSafe compatible</b><span>Magnet ring on every cover</span></div>
+    <div><b>GST invoice</b><span>18% GST shown at checkout</span></div>
+    <div><b>Cash on delivery</b><span>Pay when it reaches you</span></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-in">
+    <div><a href="#" class="logo light">shell<b>case</b></a><p>Premium back covers for the phone in your pocket.</p></div>
+    <div><h4>Shop</h4><ul id="footLinks"></ul></div>
+    <div><h4>Help</h4><ul><li><a href="#" id="footTrack">Track order</a></li><li>Shipping: 3 to 6 days</li><li>Returns: 7 days</li></ul></div>
+    <div><h4>Contact</h4><ul><li>support@shellcase.example</li><li>Mon to Sat, 10am to 7pm</li></ul></div>
+  </div>
+  <p class="copy">© 2026 Shellcase. All rights reserved.</p>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+
+<aside class="drawer" id="drawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="drawer-head"><h3>Your cart</h3><button class="x" id="closeCart" aria-label="Close cart">×</button></div>
+  <div class="ship" id="ship"></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+
+<div class="modal" id="trackModal" hidden>
+  <div class="modal-box">
+    <button class="x" id="closeTrack" aria-label="Close">×</button>
+    <h3>Track your order</h3>
+    <p>Enter the order ID from your confirmation message.</p>
+    <form id="trackForm" class="track-form">
+      <input id="trackInput" placeholder="e.g. SC-102345" required>
+      <button class="btn" type="submit">Track</button>
+    </form>
+    <div id="trackResult" class="track-result"></div>
+  </div>
+</div>
+
+<div class="modal" id="payModal" hidden>
+  <div class="modal-box wide">
+    <button class="x" id="closePay" aria-label="Close">×</button>
+    <h3>Delivery details</h3>
+    <form id="payForm" class="pay-form">
+      <input name="name" placeholder="Full name" required autocomplete="name">
+      <input name="phone" type="tel" placeholder="Mobile number (10 digits)" required pattern="[0-9]{10}" inputmode="numeric" maxlength="10" autocomplete="tel-national">
+      <input name="email" type="email" placeholder="Email (optional)" autocomplete="email">
+      <textarea name="address" placeholder="Full address (house no, street, area)" required rows="2"></textarea>
+      <div class="two"><input name="city" placeholder="City" required><input name="pincode" placeholder="Pincode" required pattern="[0-9]{6}" inputmode="numeric" maxlength="6"></div>
+      <input name="state" placeholder="State" required>
+      <div class="paychoice">
+        <label><input type="radio" name="pay" value="online" checked> Pay online <small>UPI / Card / Netbanking</small></label>
+        <label><input type="radio" name="pay" value="cod"> Cash on delivery</label>
+      </div>
+      <div class="paysum" id="paySum"></div>
+      <button class="btn blue" type="submit" id="payBtn">Continue</button>
+      <p class="payerr" id="payErr"></p>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="doneModal" hidden>
+  <div class="modal-box">
+    <button class="x" id="closeDone" aria-label="Close">×</button>
+    <h3 id="doneTitle"></h3>
+    <p id="doneText"></p>
+    <a class="btn blue" id="doneWa" target="_blank" rel="noopener">Send order details on WhatsApp</a>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="https://sdk.cashfree.com/js/v3/cashfree.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
